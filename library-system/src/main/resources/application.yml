@@ -1,0 +1,8 @@
+server:
+  port: 8082
+
+sso:
+  server-url: http://localhost:8080
+  client-id: library-system
+  client-secret: library-secret-456
+  redirect-uri: http://localhost:8082/callback
